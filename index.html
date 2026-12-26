@@ -1,186 +1,528 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Astitwo K.C. | Portfolio</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Astitwo K.C. — Technology, creativity and innovation.">
+    <title>Astitwo K.C. — Personal Portfolio</title>
 
-<link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-<link
-href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
-rel="stylesheet">
-
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-<header>
+    <div class="cursor"></div>
+    <div class="loader"><span>ASTITWO K.C.
+    </span></div>
 
-<div class="logo">
-Astitwo<span> K.C.</span>
-</div>
+    <header class="navbar">
+        <a href="#" class="logo">ASTITWO K.C.<span>.</span></a>
 
-<nav id="navbar">
+        <span class="nav-status">
+            <i></i> AVAILABLE FOR OPPORTUNITIES
+        </span>
 
-<a href="#home">Home</a>
-<a href="#about">About</a>
-<a href="#skills">Skills</a>
-<a href="#projects">Projects</a>
-<a href="#contact">Contact</a>
+        <button class="menu-btn" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+        </button>
+    </header>
 
-</nav>
+    <nav class="navigation">
+        <div class="nav-links">
+            <a href="#home">01 / Home</a>
+            <a href="#about">02 / About</a>
+            <a href="#journey">03 / Journey</a>
+            <a href="#work">04 / Selected Work</a>
+            <a href="#contact">05 / Contact</a>
+        </div>
+        <p>DESIGNED BY ASTITWO K.C.</p>
+    </nav>
 
-<div id="menu">
-<i class="fa-solid fa-bars"></i>
-</div>
+    <main>
 
-</header>
+        <!-- HERO -->
+        
+<!-- HERO SECTION -->
+<section class="hero" id="home">
 
-<section id="home" class="hero">
+    <div class="hero-top">
+        <span>PERSONAL PORTFOLIO</span>
+        <span>BHARATPUR, NEPAL</span>
+    </div>
 
-<div class="hero-text">
+    <div class="hero-layout">
 
-<h3>Hello, Welcome to my portfolio—I'm glad you're here!! I'm</h3>
+        <!-- LEFT: INTRODUCTION -->
+        <div class="hero-content">
+            <p class="eyebrow">HELLO, I'M ASTITWO K.C.</p>
 
-<h1>Astitwo K.C.</h1>
+            <h1 class="hero-title">
+                Thinking<br>
+                <span>Beyond</span><br>
+                <span class="outline">Ordinary.</span>
+            </h1>
 
-<h2>I am <span id="typing"></span></h2>
+            <p class="hero-description">
+                Technology enthusiast, creative thinker
+                and aspiring innovator. Exploring ideas,
+                building digital experiences and turning
+                curiosity into meaningful work.
+            </p>
 
-<p>
-Passionate Web Developer and Graphic Designer from Nepal.
-I create beautiful digital experiences.
-</p>
+            <div class="hero-actions">
+                <a href="#work" class="primary-btn">
+                    EXPLORE MY WORK <span>↗</span>
+                </a>
 
-<a href="#contact" class="btn">
-Hire Me
-</a>
+                <a href="#about" class="secondary-btn">
+                    MORE ABOUT ME ↓
+                </a>
+            </div>
+        </div>
 
-</div>
+        <!-- RIGHT: YOUR PHOTOGRAPH -->
+        <div class="hero-image-wrapper">
 
-<div class="hero-image">
+            <div class="image-label">
+                <span>THE PERSON BEHIND THE IDEAS</span>
+                <span>01 / PORTRAIT</span>
+            </div>
 
-<img src="astitwokc.jpg" alt="Profile">
+            <div class="hero-image">
+                <img src="Astitwo.png"
+                     alt="Portrait of Astitwo K.C."
+                     onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
 
-</div>
+                <div class="photo-placeholder">
+                    <span>YOUR<br>PHOTOGRAPH</span>
+                    <small>ADD YOUR PROFILE IMAGE</small>
+                </div>
+            </div>
 
-</section>
+            <div class="image-caption">
+                <span>ASTITWO K.C.</span>
+                <span>CREATIVE TECHNOLOGIST</span>
+            </div>
 
-<section id="about">
+        </div>
 
-<h2>About Me</h2>
+    </div>
 
-<p>
-My name is Astitwo K.C., and I am currently pursuing a Bachelor of Science in Computer Science and Information Technology (B.Sc. CSIT). I am passionate about the IT field and enjoy learning new technologies, programming concepts, and problem-solving techniques. I am always eager to expand my knowledge and improve my technical skills through continuous learning and hands-on experience.
-
-
-Beyond academics, I have a strong interest in sports. I enjoy participating in games such as football, basketball, and volleyball, which help me develop teamwork, discipline, leadership, and a competitive mindset. I believe that balancing technology with sports contributes to both personal and professional growth.
-
-
-My goal is to build a successful career in the IT industry by continuously learning, adapting to new technologies, and contributing innovative solutions to real-world challenges.
-
-
-</p>
-
-</section>
-
-<section id="skills">
-
-<h2>Skills</h2>
-
-<div class="cards">
-
-<div class="card">
-<i class="fa-brands fa-html5"></i>
-<h3>HTML</h3>
-</div>
-
-<div class="card">
-<i class="fa-brands fa-css3-alt"></i>
-<h3>CSS</h3>
-</div>
-
-<div class="card">
-<i class="fa-brands fa-js"></i>
-<h3>JavaScript</h3>
-</div>
-
-<div class="card">
-<i class="fa-solid fa-palette"></i>
-<h3>Graphic Design</h3>
-</div>
-
-</div>
-
-</section>
-
-<section id="projects">
-
-<h2>Projects</h2>
-
-<div class="cards">
-
-<div class="card">
-
-<h3>Portfolio Website</h3>
-
-<p>
-Responsive personal portfolio.
-</p>
-
-</div>
-
-<div class="card">
-
-<h3>loading.....</h3>
-
-<p>
-...........
-</p>
-
-</div>
-
-<div class="card">
-
-<h3>Loading.....</h3>
-
-<p>
-...........
-</p>
-
-</div>
-
-</div>
+    <div class="hero-index">
+        <span>SCROLL TO EXPLORE ↓</span>
+        <span>01 — 05</span>
+    </div>
 
 </section>
 
-<section id="contact">
 
-<h2>Contact Me</h2>
+        <!-- MARQUEE -->
+        <div class="marquee">
+            <div class="marquee-track">
+                <span>THINK. CREATE. BUILD. DISCOVER. — </span>
+                <span>THINK. CREATE. BUILD. DISCOVER. — </span>
+            </div>
+        </div>
 
-<form>
+        <!-- ABOUT -->
+        <section class="section about" id="about">
 
-<input type="text" placeholder="Your Name">
+            <div class="section-label">
+                <span>01 / ABOUT ME</span>
+                <span>THE PERSON BEHIND THE IDEAS</span>
+            </div>
 
-<input type="email" placeholder="Your Email">
+            <div class="about-grid">
+                <div class="about-heading">
+                    <p class="eyebrow">A LITTLE INTRODUCTION</p>
+                    <h2>Curiosity<br>is where<br><span>it begins.</span></h2>
+                </div>
 
-<textarea placeholder="Message"></textarea>
+                <div class="about-description">
+                    <p class="large-text">
+                        I believe every interesting idea
+                        deserves the opportunity to become
+                        something meaningful.
+                    </p>
 
-<button>Send Message</button>
+                    <p>
+                        I'm Astitwo K.C., a B.Sc. CSIT student
+                        at Birendra Multiple Campus, Nepal.
+                        My interests lie in technology, web
+                        development, graphic design and
+                        building creative solutions.
+                    </p>
 
-</form>
+                    <p>
+                        Beyond the screen, I enjoy working
+                        with people, taking responsibility
+                        and being part of communities that
+                        encourage learning and innovation.
+                    </p>
+
+                    <a href="#contact" class="text-link">
+                        LET'S CONNECT <span>↗</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- JOURNEY -->
+        <section class="section journey" id="journey">
+
+            <div class="section-label">
+                <span>02 / MY JOURNEY</span>
+                <span>LEARNING NEVER STOPS</span>
+            </div>
+
+            <h2 class="section-heading">
+                The journey<br>so far<span>.</span>
+            </h2>
+
+            <div class="timeline">
+
+                <div class="timeline-item">
+                    <span class="year">2026 — PRESENT</span>
+                    <div>
+                        <h3>B.Sc. CSIT</h3>
+                        <p>Birendra Multiple Campus</p>
+                        <small>Tribhuvan University, Nepal</small>
+                    </div>
+                    <span class="timeline-number">01</span>
+                </div>
+
+                <div class="timeline-item">
+                    <span class="year">2025</span>
+                    <div>
+                        <h3>Higher Secondary Education</h3>
+                        <p>Narayani Public College</p>
+                        <small>Science — Computer Science</small>
+                    </div>
+                    <span class="timeline-number">02</span>
+                </div>
+
+                <div class="timeline-item">
+                    <span class="year">EARLIER</span>
+                    <div>
+                        <h3>School Education</h3>
+                        <p>Narayani English Public Secondary School</p>
+                        <small>Building the foundation</small>
+                    </div>
+                    <span class="timeline-number">03</span>
+                </div>
+
+            </div>
+        </section>
+
+        
+<!-- BEYOND THE CLASSROOM -->
+<section class="section experience" id="experience">
+
+    <div class="section-label">
+        <span>03 / EXPERIENCE</span>
+        <span>LEADERSHIP & COMMUNITY</span>
+    </div>
+
+    <h2 class="section-heading">
+        Beyond<br>the classroom<span>.</span>
+    </h2>
+
+    <p class="experience-intro">
+        Learning doesn't happen only inside classrooms.
+        Explore the organizations, responsibilities and experiences
+        that have shaped my journey beyond academics.
+    </p>
+
+    <!-- ORGANIZATION LIST -->
+    <div id="organization-list" class="organization-list">
+
+        <button class="organization-item" onclick="openExperience('interact')">
+            <span>01</span>
+            <div>
+                <h3>Interact Club of Narayani Public</h3>
+                <p>Treasurer</p>
+            </div>
+            <span class="org-arrow">↗</span>
+        </button>
+
+        <button class="organization-item" onclick="openExperience('birendra')">
+            <span>02</span>
+            <div>
+                <h3>Birendra IT Club</h3>
+                <p>General Executive Member</p>
+            </div>
+            <span class="org-arrow">↗</span>
+        </button>
+
+        <button class="organization-item" onclick="openExperience('leo')">
+            <span>03</span>
+            <div>
+                <h3>Leo Club of Bharatpur Youth</h3>
+                <p>Tail Twister</p>
+            </div>
+            <span class="org-arrow">↗</span>
+        </button>
+
+        <button class="organization-item" onclick="openExperience('ncc')">
+            <span>04</span>
+            <div>
+                <h3>National Cadet Corps (NCC)</h3>
+                <p>Corporal (CPL) — Junior Division</p>
+            </div>
+            <span class="org-arrow">↗</span>
+        </button>
+
+    </div>
+
+    <!-- INTERACT CLUB DETAIL -->
+    <div class="organization-detail" id="detail-interact">
+        <button class="back-button" onclick="closeExperience()">← BACK TO ALL EXPERIENCES</button>
+
+        <div class="detail-layout">
+            <div class="detail-photo">
+                <img src="Interact.jpg" alt="Astitwo K.C.">
+                <div class="photo-caption">ASTITWO K.C. / 01</div>
+            </div>
+
+            <div class="detail-content">
+                <span class="detail-eyebrow">COMMUNITY SERVICE / LEADERSHIP</span>
+                <h2>Interact Club of<br><span>Narayani Public.</span></h2>
+
+                <p class="detail-role">TREASURER</p>
+
+                <p>
+                    Being part of the Interact Club of Narayani Public
+                    has given me an opportunity to learn the value of
+                    teamwork, leadership and community service.
+                </p>
+
+                <p>
+                    As Treasurer, I take responsibility for financial
+                    management and contribute to the planning and
+                    activities of the club.
+                </p>
+
+                <p>
+                    This journey has taught me that leadership is not
+                    simply about holding a position. It is about
+                    taking responsibility, supporting others and
+                    making a positive difference.
+                </p>
+
+                <div class="detail-signature">
+                    — Astitwo K.C.
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- BIRENDRA IT CLUB DETAIL -->
+    <div class="organization-detail" id="detail-birendra">
+        <button class="back-button" onclick="closeExperience()">← BACK TO ALL EXPERIENCES</button>
+
+        <div class="detail-layout">
+            <div class="detail-photo">
+                <img src="Birendra.jpg" alt="Astitwo K.C.">
+                <div class="photo-caption">ASTITWO K.C. / 02</div>
+            </div>
+
+            <div class="detail-content">
+                <span class="detail-eyebrow">TECHNOLOGY / INNOVATION</span>
+                <h2>Birendra<br><span>IT Club.</span></h2>
+
+                <p class="detail-role">GENERAL EXECUTIVE MEMBER</p>
+
+                <p>
+                    Technology is more than just a subject for me;
+                    it is a space where curiosity meets creativity.
+                </p>
+
+                <p>
+                    Being a General Executive Member of Birendra IT
+                    Club allows me to connect with technology
+                    enthusiasts, participate in activities and
+                    contribute to the IT community.
+                </p>
+
+                <p>
+                    I enjoy being involved in teamwork, organizing
+                    technology-related activities and creating
+                    opportunities for students to learn and innovate.
+                </p>
+
+                <div class="detail-signature">— Astitwo K.C.</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- LEO CLUB DETAIL -->
+    <div class="organization-detail" id="detail-leo">
+        <button class="back-button" onclick="closeExperience()">← BACK TO ALL EXPERIENCES</button>
+
+        <div class="detail-layout">
+            <div class="detail-photo">
+                <img src="Leo.jpg" alt="Astitwo K.C.">
+                <div class="photo-caption">ASTITWO K.C. / 03</div>
+            </div>
+
+            <div class="detail-content">
+                <span class="detail-eyebrow">VOLUNTEERING / FELLOWSHIP</span>
+                <h2>Leo Club of<br><span>Bharatpur Youth.</span></h2>
+
+                <p class="detail-role">TAIL TWISTER</p>
+
+                <p>
+                    My involvement with Leo Club of Bharatpur Youth
+                    has helped me understand the importance of
+                    volunteering, friendship and community involvement.
+                </p>
+
+                <p>
+                    As Tail Twister, I am part of the club's
+                    fellowship activities and help create a positive
+                    and friendly environment among members.
+                </p>
+
+                <p>
+                    I believe that small efforts, teamwork and
+                    positive connections can create meaningful change.
+                </p>
+
+                <div class="detail-signature">— Astitwo K.C.</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- NCC DETAIL -->
+    <div class="organization-detail" id="detail-ncc">
+        <button class="back-button" onclick="closeExperience()">← BACK TO ALL EXPERIENCES</button>
+
+        <div class="detail-layout">
+            <div class="detail-photo">
+                <img src="NCC.jpg" alt="Astitwo K.C.">
+                <div class="photo-caption">ASTITWO K.C. / 04</div>
+            </div>
+
+            <div class="detail-content">
+                <span class="detail-eyebrow">DISCIPLINE / PERSONAL DEVELOPMENT</span>
+                <h2>National Cadet<br><span>Corps (NCC).</span></h2>
+
+                <p class="detail-role">CORPORAL (CPL) — JUNIOR DIVISION</p>
+
+                <p>
+                    My journey with the National Cadet Corps has
+                    been an important part of my personal development.
+                </p>
+
+                <p>
+                    Through NCC training and responsibilities, I have
+                    learned the importance of discipline, teamwork,
+                    respect and leadership.
+                </p>
+
+                <p>
+                    Wearing the rank of Corporal (CPL) motivates me
+                    to become more responsible, confident and
+                    committed to continuous improvement.
+                </p>
+
+                <div class="detail-signature">— Astitwo K.C.</div>
+            </div>
+        </div>
+    </div>
 
 </section>
 
-<footer>
+        <!-- PROJECTS -->
+        <section class="section projects" id="work">
 
-<p>
-© 2026 Astitwo KC | All Rights Reserved
-</p>
+            <div class="section-label">
+                <span>04 / SELECTED WORK</span>
+                <span>IDEAS INTO REALITY</span>
+            </div>
 
-</footer>
+            <h2 class="section-heading">
+                Things I've<br>been building<span>.</span>
+            </h2>
 
-<script src="script.js"></script>
+            <div class="project-grid">
 
+                <a href="https://educhain.astitwokc.com.np"
+                   target="_blank" rel="noopener noreferrer"
+                   class="project-card project-large">
+                    <div class="project-visual educhain">
+                        <span class="visual-number">01</span>
+                        <span class="visual-title">EDU<br>CHAIN.</span>
+                        <span class="visual-symbol">↗</span>
+                    </div>
+                    <div class="project-info">
+                        <div>
+                            <h3>EduChain</h3>
+                            <p>Scholarship discovery & opportunities</p>
+                        </div>
+                        <span>WEB / BLOCKCHAIN</span>
+                    </div>
+                </a>
+
+                <a href="#" class="project-card project-small">
+                    <div class="project-visual hamrobook">
+                        <span class="visual-number">02</span>
+                        <span class="visual-title">HAMRO<br>BOOK.</span>
+                        <span class="visual-symbol">↗</span>
+                    </div>
+                    <div class="project-info">
+                        <div>
+                            <h3>Hamro Book Services</h3>
+                            <p>Learning and educational platform</p>
+                        </div>
+                        <span>EDUCATION / WEB</span>
+                    </div>
+                </a>
+
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="contact" id="contact">
+
+            <div class="section-label">
+                <span>05 / GET IN TOUCH</span>
+                <span>LET'S MAKE SOMETHING MEANINGFUL</span>
+            </div>
+
+            <p class="eyebrow">HAVE AN IDEA?</p>
+
+            <h2>
+                Let's create<br>
+                <span>something.</span>
+            </h2>
+
+            <a href="mailto:your-email@example.com" class="contact-button">
+                GET IN TOUCH <span>↗</span>
+            </a>
+
+            <div class="social-links">
+                <a href="https://github.com/kcastitwo7-sys" target="_blank" rel="noopener noreferrer">GITHUB ↗</a>
+                <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LINKEDIN ↗</a>
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">INSTAGRAM ↗</a>
+                <a href="https://astitwokc.com.np" target="_blank" rel="noopener noreferrer">WEBSITE ↗</a>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <a href="#" class="logo">ASTITWO K.C.<span>.</span></a>
+        <p>DESIGNED & DEVELOPED BY ASTITWO K.C.</p>
+        <span>© <span id="year"></span> ALL RIGHTS RESERVED.</span>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
